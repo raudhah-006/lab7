@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Alex Rivera | Creative Developer Portfolio</title>
+  <!-- External CSS -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- Font Awesome for Profile Card Social Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+  <!-- 3. SIDE NAVIGATION -->
+  <nav class="side-nav" aria-label="Section Navigation">
+    <a href="#hero">Home</a>
+    <a href="#about">Profile</a>
+    <a href="#gallery">Showcase</a>
+    <a href="#skills">Progress</a>
+    <a href="#faq">FAQ</a>
+    <a href="#contact">Join / Login</a>
+  </nav>
+
+  <!-- MAIN CONTENT WRAPPER -->
+  <main class="main-content">
+
+    <!-- 1. TRANSPARENT IMAGE TEXT (Hero Banner) -->
+    <section id="hero" class="hero-section">
+      <div class="hero-image-container">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1400&q=80" alt="Developer Workspace">
+        <div class="overlay-text">
+          <h1>Crafting Interactive Web Experiences</h1>
+          <p>Front-End Engineering • UI/UX Design • Dynamic Interfaces</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PROFILE CARD -->
+    <section id="about" class="section-block">
+      <h2 class="section-title">About Me</h2>
+      <div class="profile-card">
+        <div class="card-header">
+          <span>CREATIVE DEVELOPER</span>
+        </div>
+        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80" alt="Alex Rivera" class="profile-image">
+        <h3 class="profile-name">Alex Rivera</h3>
+        <p class="profile-title">Lead Front-End Engineer & UI Designer</p>
+        <p class="profile-education">B.Sc. Computer Science • University of Malaya</p>
+        <p class="profile-bio">Passionate about building responsive, accessible, and interactive web applications using clean HTML, CSS, and JavaScript.</p>
+        <div class="social-links">
+          <a href="https://github.com" target="_blank" aria-label="Website"><i class="fa-solid fa-globe"></i></a>
+          <a href="https://twitter.com" target="_blank" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="https://github.com" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+        </div>
+        <a href="#contact" class="contact-btn">Get In Touch</a>
+      </div>
+    </section>
+
+    <!-- 4. AUTOMATIC SLIDESHOW -->
+    <section id="gallery" class="section-block">
+      <h2 class="section-title">Featured Projects Showcase</h2>
+      <div class="slideshow-container">
+        <div class="slide fade">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1200&q=80" alt="Analytics Dashboard">
+          <div class="slide-caption">01 / 03 — FinTech Analytics Dashboard</div>
+        </div>
+        <div class="slide fade">
+          <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80" alt="Code Editor">
+          <div class="slide-caption">02 / 03 — Cloud IDE Collaboration Suite</div>
+        </div>
+        <div class="slide fade">
+          <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80" alt="E-Commerce Platform">
+          <div class="slide-caption">03 / 03 — Minimalist E-Commerce Storefront</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PROGRESS BAR -->
+    <section id="skills" class="section-block">
+      <h2 class="section-title">Current Project Milestone Tracker</h2>
+      <div class="progress-card">
+        <p class="progress-label">Portfolio Redesign Sprint: <strong id="progress-text">40%</strong> Complete</p>
+        <div class="progress-container">
+          <div class="progress-bar" id="progress-bar" style="width: 40%;"></div>
+        </div>
+        <div class="progress-controls">
+          <button id="increase-progress" class="btn-primary">+10% Milestone</button>
+          <button id="reset-progress" class="btn-secondary">Reset</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. COLLAPSIBLE SECTION -->
+    <section id="faq" class="section-block">
+      <h2 class="section-title">Frequently Asked Questions</h2>
+      <div class="faq-wrapper">
+        <button class="collapsible">What technologies do you specialize in?</button>
+        <div class="content">
+          <p>I specialize in semantic HTML5, modern CSS3 (Flexbox, Grid, animations), vanilla JavaScript (ES6+), and responsive UI/UX prototyping.</p>
+        </div>
+
+        <button class="collapsible">Are you available for freelance web projects?</button>
+        <div class="content">
+          <p>Yes! I am currently accepting select front-end development and landing page design projects. Log in to the client portal below to book a slot.</p>
+        </div>
+
+        <button class="collapsible">How long does a typical website build take?</button>
+        <div class="content">
+          <p>A standard responsive multi-section website takes 1 to 2 weeks from initial wireframe approval to final deployment.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. FORM ON IMAGE -->
+    <section id="contact" class="section-block">
+      <h2 class="section-title">Client Portal Access</h2>
+      <div class="form-image-container">
+        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1400&q=80" alt="Team Collaboration Background">
+        <div class="form-container">
+          <h3>Client Login</h3>
+          <form id="portal-form" action="#" method="post">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password" placeholder="Enter Password" required>
+
+            <button type="submit">Sign In</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- External JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
